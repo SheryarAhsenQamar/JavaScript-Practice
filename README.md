@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Java Practice - VS Code Ready
 
 This folder contains the Java source files extracted from the supplied NetBeans projects.
@@ -41,3 +42,7 @@ See `PROGRAM_MAPPING.csv` to find the original NetBeans project and Java filenam
 
 ## Important
 The original uploaded archive has not been modified. These are converted copies. Keep the original archive as a backup.
+=======
+# JavaScript-Practice
+JavaScript practice programs, personal coursework, exercises, and coding experiments from beginner to advanced level.
+>>>>>>> 7729749276069e0a781604d68d54c682577d798d
